@@ -1,0 +1,7 @@
+.img-circle {  
+   width: 270px;      
+  height: 270px;     
+  border-radius: 10%;
+  object-fit: cover;
+  object-position: center 15%;
+}
